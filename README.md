@@ -1,95 +1,151 @@
-<h1 align="center">Mohamed Saad</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Data Scientist &amp; Machine Learning Engineer</strong><br/>
-  B.Sc. Computer &amp; Information Science — Alexandria University (2028) · Alexandria, Egypt
+<!-- Animated Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:2563EB&height=210&section=header&text=Mohamed%20Saad&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Data%20Scientist%20%E2%80%A2%20ML%20Engineer%20%E2%80%A2%20Systems%20Builder&descSize=17&descAlignY=62&descColor=93C5FD&animation=fadeIn" alt="Mohamed Saad Header Banner" width="100%" />
+
+<!-- Animated Typing Tagline -->
+<a href="https://mo7medSa3d.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Production+ML+Systems+%E2%80%94+Raw+Data+%E2%86%92+Dockerized+Inference;175K%2B+Records+Modeled+%C2%B7+XGBoost+%C2%B7+TensorFlow+%C2%B7+Scikit-Learn;Executive+BI+%26+Resilient+ETL+%C2%B7+Power+BI+%C2%B7+SQL+%C2%B7+Playwright;Full-Stack+%26+Multi-Platform+Systems+%C2%B7+Next.js+%C2%B7+Go+%C2%B7+Kotlin" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<!-- Primary Action Links & Live Profile Counter -->
+<p>
+  <a href="https://mo7medSa3d.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/mo7medsa3d"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://mo7medSa3d.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9_PDF-E11D48?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Résumé"/></a>
+  <a href="mailto:mosaadx229@gmail.com"><img src="https://img.shields.io/badge/Email-16A34A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=mo7medSa3d&style=for-the-badge&color=0F172A&label=VIEWS" alt="Profile Views"/>
 </p>
 
+</div>
+
+---
+
+## ⚡ About
+
+- **B.Sc. Computer & Information Science (Data Science)** — Alexandria University (2028) · Alexandria, Egypt.
+- Build **end-to-end production ML systems** — from automated scraping and feature pipelines to ensemble modeling, Dockerized APIs, and executive BI.
+- **175K+ records modeled** across hospitality, real estate, automotive, sports analytics, credit risk, HR, and healthcare.
+- Also architect and ship full commercial products: multi-platform POS/ERP, B2B collections SaaS, Odoo printing infrastructure, and bilingual Android apps.
+- Open to **Data Science / Machine Learning Engineering** opportunities.
+
 <p align="center">
-  <a href="https://mo7medSa3d.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/mo7medsa3d"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://mo7medSa3d.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Résumé_Download-E11D48?style=flat-square" alt="Résumé"/></a>
-  <a href="mailto:mosaadx229@gmail.com"><img src="https://img.shields.io/badge/Email-16A34A?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="./assets/ml-pipeline.svg" alt="Production ML and Systems Pipeline" width="100%" />
 </p>
 
 ---
 
-## About
+## 🎬 Live Project Showcases
 
-- Computer & Data Science student building **production ML systems** — from raw data and feature pipelines to deployed, Dockerized inference.
-- **175K+ records modeled** across ML, BI, and automation, with shipped dashboards used for real decisions.
-- Also ship full products: bilingual commerce, POS/ERP, collections SaaS, Odoo printing infrastructure, and Android apps.
-- Open to **Data Science / ML Engineering** opportunities.
+<p align="center">
+  <img src="./assets/ml-bi-showcase.gif" alt="ML, BI and Automation Showcase Reel" width="100%" />
+</p>
 
-## Skills
+<p align="center">
+  <img src="./assets/products-showcase.gif" alt="Shipped Systems and ERP Showcase Reel" width="100%" />
+</p>
 
-**Machine Learning & Data**
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+## 🚀 Featured Work
 
-**Engineering**
+### 🤖 Machine Learning & NLP
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## Featured Work
-
-### Machine Learning
-
-| Project | What it does | Key result |
+| Project | Architecture & Stack | Key Result |
 |---|---|---|
-| [Hotel Booking Cancellation Prediction](https://github.com/mo7medSa3d/Hotel-Booking-Cancellation-Prediction) | End-to-end cancellation classifier, Flask inference UI, Dockerized (`Scikit-Learn`) | **120K+ bookings** |
-| [FIFA Player Analytics](https://github.com/mo7medSa3d/fifa-player-analytics-ml) | Value regression + tier classification, stacking/RF/SVR/KNN ensembles | **~20K players · +10% R² vs baseline** |
-| [Used Car Price Prediction](https://github.com/mo7medSa3d/Used-Car-Price-Prediction-ML-Assignment) | Full preprocessing & tuning pipeline on messy listings data | **72K+ listings · R² ≈ 0.79** |
-| [Home Equity Credit Risk](https://github.com/mo7medSa3d/credit-risk-clustering) | PCA + K-Medoids/Hierarchical clustering, fuzzy risk score, genetic feature selection | **82.4% accuracy** |
-| [Egypt Real Estate — Dubizzle](https://github.com/mo7medSa3d/Real-Estate-Price-Prediction-Project-in-Egypt-Dubizzle-) | Scraped 4,500+ listings, XGBoost fair-price modeling | **4,500+ listings** |
-| [Regression From Scratch](https://github.com/mo7medSa3d/regression-from-scratch) | NumPy-only linear regression, custom gradient descent, L1/L2 | From first principles |
-| [SMS Spam Detector](https://github.com/mo7medSa3d/SMS-Spam-Detector) | TensorFlow/Keras NLP classifier with confidence scores (Flask) | Deep-learning NLP |
+| [**Hotel Booking Cancellation Prediction**](https://github.com/mo7medSa3d/Hotel-Booking-Cancellation-Prediction) | End-to-end classifier, preprocessing pipeline, Flask inference UI, Dockerized (`Scikit-Learn`) | **120K+ bookings** |
+| [**FIFA Player Analytics & Market Value**](https://github.com/mo7medSa3d/fifa-player-analytics-ml) | Value regression + tier classification using Stacking, Random Forest, SVR & KNN ensembles | **~20K players · +10% R² vs baseline** |
+| [**Used Car Price Prediction**](https://github.com/mo7medSa3d/Used-Car-Price-Prediction-ML-Assignment) | End-to-end preprocessing, feature engineering & hyperparameter tuning on messy listings | **72K+ listings · R² ≈ 0.79** |
+| [**Home Equity Credit Risk**](https://github.com/mo7medSa3d/credit-risk-clustering) | PCA + K-Medoids / Hierarchical clustering, fuzzy risk scoring, genetic feature selection | **82.4% accuracy** |
+| [**Egypt Real Estate — Dubizzle**](https://github.com/mo7medSa3d/Real-Estate-Price-Prediction-Project-in-Egypt-Dubizzle-) | Automated scraping + cleaning + XGBoost fair-price valuation model | **4,500+ listings** |
+| [**SMS Spam Detector**](https://github.com/mo7medSa3d/SMS-Spam-Detector) | TensorFlow / Keras deep-learning NLP classifier with calibrated confidence & Flask UI | **Deep-learning NLP** |
+| [**Regression From Scratch**](https://github.com/mo7medSa3d/regression-from-scratch) | Pure NumPy linear regression, custom gradient descent, L1/L2 regularization | **From first principles** |
 
-### BI & Automation
+### 📊 BI, Analytics & Data Automation
 
-| Project | What it does | Key result |
+| Project | Architecture & Stack | Key Result |
 |---|---|---|
-| [HR Analytics Dashboard](https://github.com/mo7medSa3d/Interactive-HR-Analytics-Dashboard) | Power BI + DAX: attrition, compensation, workforce drill-downs | **1.4K+ HR records** |
-| [Healthcare Analytics](https://github.com/mo7medSa3d/PowerBI-Sales-Dashboard) | SQL + star-schema Power BI, executive KPIs & trends | **23.8K+ records** |
-| [Hatla2ee Car Scraper](https://github.com/mo7medSa3d/Hatla2ee-Car-Scraper-Market-Analysis) | Resilient Playwright/Selenium extraction pipeline | **5,700+ listings** |
+| [**Healthcare Analytics Dashboard**](https://github.com/mo7medSa3d/PowerBI-Sales-Dashboard) | SQL preprocessing + star-schema Power BI model, executive KPIs & trends | **23.8K+ records** |
+| [**Interactive HR Analytics Dashboard**](https://github.com/mo7medSa3d/Interactive-HR-Analytics-Dashboard) | Power BI + custom DAX measures & Power Query for attrition & compensation | **1.4K+ HR records** |
+| [**Hatla2ee Vehicle Scraper**](https://github.com/mo7medSa3d/Hatla2ee-Car-Scraper-Market-Analysis) | Resilient Playwright / Selenium extraction pipeline with schema normalization | **5,700+ listings** |
 
-### Products
+### 🧱 Production Systems & AI Agents
 
-| Project | What it is |
-|---|---|
-| [Qorlyx](https://github.com/mo7medSa3d/qorlyx) | Bilingual commerce engine — WhatsApp checkout, order tracking, admin (Next.js 16 · React 19 · TypeScript) |
-| [RAZD POS & ERP](https://github.com/mo7medSa3d/razd-pos) | POS + inventory + double-entry accounting, ZATCA/ETA e-invoicing (web · Electron · Android) |
-| [Dafqly](https://github.com/mo7medSa3d/dafqly) | Arabic-first B2B collections SaaS — PostgreSQL RLS, WhatsApp/SMS reminders, Paymob, AI copilot |
-| [Itbaa](https://github.com/mo7medSa3d/Itbaa.odoo) · [Yaseir](https://github.com/mo7medSa3d/oddo-print) | Direct Odoo 17–20 printing — Tauri/Rust, Android, Go agent, offline Ed25519 licensing |
-| [Jumlo](https://github.com/mo7medSa3d/Jumlo) | Bilingual Android app (Kotlin · Compose): 22 PDF/Office/OCR/download tools |
-| [Multi-Agent AI System](https://github.com/mo7medSa3d/Multi-Agent-AI-System) | LangGraph agents, MCP tools, supervisor routing, guardrails & HITL *(in progress)* |
+| System | What it is | Access |
+|---|---|---|
+| [**RAZD POS & ERP**](https://github.com/mo7medSa3d/razd-pos) | POS, inventory, KDS, double-entry accounting & **ZATCA / ETA** e-invoicing *(Web · Electron · Android)* | [GitHub](https://github.com/mo7medSa3d/razd-pos) |
+| [**Dafqly**](https://github.com/mo7medSa3d/dafqly) | Arabic-first multi-tenant B2B collections SaaS — PostgreSQL RLS, WhatsApp/SMS reminders, Paymob, AI copilot | [GitHub](https://github.com/mo7medSa3d/dafqly) |
+| [**Jumlo**](https://github.com/mo7medSa3d/Jumlo) | Bilingual Android suite *(Kotlin · Jetpack Compose)*: 22 PDF markup, Office, OCR & download tools | [GitHub](https://github.com/mo7medSa3d/Jumlo) |
+| [**Multi-Agent AI System**](https://github.com/mo7medSa3d/Multi-Agent-AI-System) | LangGraph multi-agent orchestration, MCP tools, supervisor routing, guardrails & HITL | [GitHub](https://github.com/mo7medSa3d/Multi-Agent-AI-System) |
+| **Qorlyx** | Bilingual commerce engine — WhatsApp checkout, live order tracking & admin panel *(Next.js 16 · React 19 · TS)* | *Private · [Demo on request](mailto:mosaadx229@gmail.com?subject=Qorlyx%20Demo)* |
+| **Itbaa & Yaseir** | Direct Odoo 17–20 silent printing — Tauri/Rust, Android, Go agent, WebSocket outbox & offline Ed25519 licensing | *Private · [Demo on request](mailto:mosaadx229@gmail.com?subject=Odoo%20Print%20Demo)* |
 
-## GitHub Stats
+---
 
-<table align="center">
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Machine Learning, Data & BI**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+
+**Engineering, Backend & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,fastapi,flask,kotlin,go,rust,postgres,mysql,docker,linux,git&perline=7" alt="Engineering Tech Stack Icons" />
+
+</div>
+
+---
+
+## 📊 GitHub Analytics & Activity
+
+<div align="center">
+
+<table>
   <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=mo7medSa3d&show_icons=true&hide_border=true&theme=dark" alt="GitHub stats"/></td>
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mo7medSa3d&layout=compact&hide_border=true&theme=dark" alt="Top languages"/></td>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=mo7medSa3d&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://streak-stats.demolab.com?user=mo7medSa3d&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mo7medSa3d&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mo7medSa3d&theme=tokyonight&utcOffset=2" alt="Productive Time" width="100%" />
+    </td>
   </tr>
 </table>
 
+<img src="https://www.gitskins.com/api/section/heatmap?username=mo7medsa3d&theme=github-dark&mode=dark" alt="Contribution Heatmap" width="100%" />
+
+</div>
+
 ---
 
-<p align="center">
-  <a href="mailto:mosaadx229@gmail.com">mosaadx229@gmail.com</a> · <a href="https://www.linkedin.com/in/mo7medsa3d">LinkedIn</a> · <a href="https://mo7medSa3d.vercel.app">Portfolio</a> · Alexandria, Egypt
+<div align="center">
+
+<p>
+  <a href="mailto:mosaadx229@gmail.com">mosaadx229@gmail.com</a> ·
+  <a href="https://www.linkedin.com/in/mo7medsa3d">LinkedIn</a> ·
+  <a href="https://mo7medSa3d.vercel.app">Portfolio</a> ·
+  <a href="https://mo7medSa3d.vercel.app/resume.pdf">Résumé</a> ·
+  Alexandria, Egypt
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:2563EB&height=110&section=footer" alt="Footer Wave" width="100%" />
+
+</div>
